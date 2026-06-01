@@ -1,0 +1,8 @@
+{
+  "formatVersion": 1,
+  "name": "bal",
+  "version": "0.1.0",
+  "summary": "ReqPack wrapper plugin for Ballerina bal",
+  "description": "Thin ReqPack wrapper bundle for managing Ballerina packages through the bal CLI and shared .ballerina repositories cache",
+  "license": "MIT"
+}
